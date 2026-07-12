@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kural-amudhan.github.io/pondy-lakehouse/sitemap.xml

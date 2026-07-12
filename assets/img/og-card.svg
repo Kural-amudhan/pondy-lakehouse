@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+<defs><filter id="og"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.04 0"/>
+<feComposite operator="over" in2="SourceGraphic"/></filter></defs>
+<rect width="1200" height="630" fill="#F7F0E4"/>
+<g filter="url(#og)">
+<ellipse cx="950" cy="560" rx="500" ry="180" fill="#8FA98F" opacity="0.5"/>
+<ellipse cx="1000" cy="610" rx="380" ry="130" fill="#B45A3C" opacity="0.35"/>
+<path d="M700 560 V300 a150 150 0 0 1 300 0 V560 Z" fill="#C4906B" opacity="0.5"/>
+<path d="M700 560 V300 a150 150 0 0 1 300 0 V560 Z" fill="none" stroke="#4F3A2E" stroke-width="2.5"/>
+<circle cx="850" cy="260" r="55" fill="#F7F0E4" stroke="#4F3A2E" stroke-width="1.5"/>
+<path d="M730 470 q45 -30 90 0 t90 0" fill="none" stroke="#4F3A2E" stroke-width="2.5" opacity="0.5"/>
+</g>
+<text x="90" y="220" font-family="Georgia, serif" font-size="76" fill="#3B2F2F">Slow mornings</text>
+<text x="90" y="310" font-family="Georgia, serif" font-style="italic" font-size="76" fill="#B45A3C">by the still water.</text>
+<text x="92" y="390" font-family="Georgia, serif" font-size="30" fill="#6B5B4B">A boho lakeside homestay · Pondicherry</text>
+<text x="92" y="440" font-family="Georgia, serif" font-size="24" fill="#6B5B4B" opacity="0.8">6 private 1BHK homes · 50 m from Kanaganeri Lake</text>
+</svg>
